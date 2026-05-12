@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>resources/car.svg</file>
+        <file>resources/rode-mask.svg</file>
+        <file>resources/rode.svg</file>
+        <file>resources/out-light.svg</file>
+        <file>resources/inner-light.svg</file>
+        <file>resources/left_turn_light.svg</file>
+        <file>resources/right_turn_light.svg</file>
+        <file>resources/short_light.svg</file>
+        <file>resources/far_light.svg</file>
+        <file>resources/position.svg</file>
+    </qresource>
+</RCC>

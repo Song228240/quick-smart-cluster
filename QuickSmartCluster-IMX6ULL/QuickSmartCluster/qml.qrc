@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>components/CustomComponents/CanvasHelper.qml</file>
+        <file>components/cluster/VirtualCluster.qml</file>
+        <file>components/cluster/AvgConsumptionCluster.qml</file>
+        <file>components/cluster/TopClusterTelltales.qml</file>
+        <file>components/center/CarWithLights.qml</file>
+        <file>components/center/RoadMapPreview.qml</file>
+    </qresource>
+</RCC>
